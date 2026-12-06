@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SAM 40: Dataset of 40 Subject EEG Recordings to Monitor the Induced-Stress while performing Stroop Color-Word Test, Arithmetic Task, and Mirror Image Recognition Task",
-  "description": "SAM 40 is an EEG dataset from 40 participants recorded to monitor induced mental stress. Participants performed a Stroop color-word test, an arithmetic task, a mirror image recognition task, and a relaxing-music baseline. Data were recorded with a 32-channel Emotiv Epoc Flex at 128 Hz, giving 480 recordings of 25 s each (4 tasks x 3 runs per subject). This is a BIDS conversion of the original figshare release.",
-  "methods_description": "EEG was recorded from 40 participants with a 32-channel Emotiv Epoc Flex system at 128 Hz. Each participant completed four tasks (relaxing music baseline, Stroop color-word test, mental arithmetic, mirror image recognition), with three 25 s runs per task. The raw unfiltered .mat recordings were converted to BIDS BrainVision format with MNE-BIDS.",
+  "description": "SAM 40 is an EEG dataset from 40 participants recorded to monitor induced stress during cognitive tasks. Participants completed a Stroop color-word test, a mental arithmetic task, a mirror image recognition task, and a relaxing-music baseline. Recordings were acquired with a 32-channel Emotiv Epoc Flex at 128 Hz (3 runs of 25 s per task, 480 recordings in total). This is a BIDS conversion of the original figshare release.",
+  "methods_description": "EEG was recorded from 40 participants with a 32-channel Emotiv Epoc Flex at 128 Hz. Each participant performed four tasks (relaxing music baseline, Stroop color-word test, mental arithmetic verification, mirror image recognition), with three 25 s runs per task. Unfiltered raw recordings were converted to BIDS BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -103,7 +103,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "73c9135015a861785033e9bc85562dcd942a9fc73f313fa11829cd7b1cb7d738"
+  "source_hash": "b762c71bf155d382232569d05c4e74799e9e53ca7c7e0f425e9734ba82c7f2d7"
 }

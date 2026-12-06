@@ -26,11 +26,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.14560530.v1",
-      "URL": "https://figshare.com/articles/dataset/SAM_40_Dataset_of_40_Subject_EEG_Recordings_to_Monitor_the_Induced-Stress_while_performing_Stroop_Color-Word_Test_Arithmetic_Task_and_Mirror_Image_Recognition_Task/14560530/1"
+      "URL": "https://figshare.com/articles/dataset/SAM_40_Dataset_of_40_Subject_EEG_Recordings_to_Monitor_the_Induced-Stress_while_performing_Stroop_Color-Word_Test_Arithmetic_Task_and_Mirror_Image_Recognition_Task/14560530/1",
+      "Version": "1"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Ethical approval was obtained from the Institutional Ethics Committee, Gauhati University, reference no. GUIEC/2019/019 dated: 15/10/2019. The experiment involved human subjects in research whose participation was completely consensual, anonymous, and voluntary. Before opting to partake in the study, the participants were informed about the nature of the study. The data collection was conducted according to the Declaration of Helsinki."
   ],

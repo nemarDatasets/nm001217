@@ -1,2 +1,7 @@
+1.0.1 2026-12-06
+  - Cleared MNE-BIDS Nyquist cutoff defaults (low_cutoff/high_cutoff -> n/a) across all 480 *_channels.tsv.
+  - Set EEGReference="CMS/DRL on left and right mastoids" across all 480 *_eeg.json.
+  - Added SourceDatasets[0].Version="1" and updated README units (uV), task/run key, and derivatives/neuralreport/ note.
+
 1.0.0 2026-12-06
   - Initial clean BIDS release (CC-BY-4.0) converted from Data/raw_data of source release.

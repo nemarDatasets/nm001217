@@ -6,7 +6,7 @@
   "SoftwareFilters": "n/a",
   "RecordingDuration": 24.9921875,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "CMS/DRL on left and right mastoids",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "based on the extended 10/20 system",
   "EEGChannelCount": 32,

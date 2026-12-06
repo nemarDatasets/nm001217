@@ -1,0 +1,42 @@
+{
+  "Name": "SAM 40: Dataset of 40 Subject EEG Recordings to Monitor the Induced-Stress while performing Stroop Color-Word Test, Arithmetic Task, and Mirror Image Recognition Task",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "BCI Lab GU",
+    "Ghosh, Rajdeep",
+    "Nabamita Deb",
+    "Sengupta, Kaushik",
+    "Anurag Phukan",
+    "Nitin Choudhury",
+    "Sreshtha Kashyap",
+    "Souvik Phadikar",
+    "Saha, Ramesh",
+    "Pranesh Das",
+    "Nidul Sinha",
+    "Dutta, Priyanka"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.14560530.v1",
+      "URL": "https://figshare.com/articles/dataset/SAM_40_Dataset_of_40_Subject_EEG_Recordings_to_Monitor_the_Induced-Stress_while_performing_Stroop_Color-Word_Test_Arithmetic_Task_and_Mirror_Image_Recognition_Task/14560530/1"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Ethical approval was obtained from the Institutional Ethics Committee, Gauhati University, reference no. GUIEC/2019/019 dated: 15/10/2019. The experiment involved human subjects in research whose participation was completely consensual, anonymous, and voluntary. Before opting to partake in the study, the participants were informed about the nature of the study. The data collection was conducted according to the Declaration of Helsinki."
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/SAM_40_Dataset_of_40_Subject_EEG_Recordings_to_Monitor_the_Induced-Stress_while_performing_Stroop_Color-Word_Test_Arithmetic_Task_and_Mirror_Image_Recognition_Task/14560530/1",
+    "https://doi.org/10.1016/j.dib.2021.107772"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

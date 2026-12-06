@@ -1,0 +1,109 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "BCI Lab GU": {},
+    "Ghosh, Rajdeep": {
+      "orcid": "0000-0001-6938-9956"
+    },
+    "Nabamita Deb": {
+      "orcid": "0000-0002-1860-5548"
+    },
+    "Sengupta, Kaushik": {
+      "orcid": "0000-0002-9332-5407"
+    },
+    "Anurag Phukan": {
+      "orcid": "0000-0002-5684-8698"
+    },
+    "Nitin Choudhury": {},
+    "Sreshtha Kashyap": {},
+    "Souvik Phadikar": {
+      "orcid": "0000-0002-7122-2095"
+    },
+    "Saha, Ramesh": {
+      "orcid": "0000-0003-0003-9450"
+    },
+    "Pranesh Das": {
+      "orcid": "0000-0002-4375-676X"
+    },
+    "Nidul Sinha": {},
+    "Dutta, Priyanka": {
+      "orcid": "0000-0001-9500-751X"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.14560530.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.dib.2021.107772",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001217",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001217",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "SAM 40: Dataset of 40 Subject EEG Recordings to Monitor the Induced-Stress while performing Stroop Color-Word Test, Arithmetic Task, and Mirror Image Recognition Task",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "188 MB (962 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 40 participants collected to monitor induced stress during three tasks: the Stroop color-word test, an arithmetic task, and a mirror image recognition task, plus a relaxation condition. Data were recorded with a 32-channel Emotiv Epoc Flex at 128 Hz, with 3 trials per task per subject, for 480 recordings (about 3.33 hours). This BIDS deposit is a signal-identical conversion of the original figshare release.",
+  "methods_description": "EEG was recorded with a 32-channel Emotiv Epoc Flex at 128 Hz from 40 subjects. Each subject performed four conditions (arithmetic, mirror image recognition, relax, Stroop) with 3 trials each. Unfiltered raw .mat files were converted to BIDS BrainVision format with MNE-BIDS, with signal values preserved (µV converted to V). Ethical approval was obtained from the Gauhati University Institutional Ethics Committee.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "stress"
+    },
+    {
+      "term": "Stroop test"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "mirror image recognition"
+    },
+    {
+      "term": "Emotiv Epoc Flex"
+    }
+  ],
+  "source_hash": "6eb63f29f422dff9e537e4528541175879ca45035d9679fbf03090bd055f64e2"
+}

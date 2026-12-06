@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "SAM 40: Dataset of 40 Subject EEG Recordings to Monitor the Induced-Stress while performing Stroop Color-Word Test, Arithmetic Task, and Mirror Image Recognition Task",
+  "description": "SAM 40 is an EEG dataset from 40 participants recorded to monitor induced mental stress. Participants performed a Stroop color-word test, an arithmetic task, a mirror image recognition task, and a relaxing-music baseline. Data were recorded with a 32-channel Emotiv Epoc Flex at 128 Hz, giving 480 recordings of 25 s each (4 tasks x 3 runs per subject). This is a BIDS conversion of the original figshare release.",
+  "methods_description": "EEG was recorded from 40 participants with a 32-channel Emotiv Epoc Flex system at 128 Hz. Each participant completed four tasks (relaxing music baseline, Stroop color-word test, mental arithmetic, mirror image recognition), with three 25 s runs per task. The raw unfiltered .mat recordings were converted to BIDS BrainVision format with MNE-BIDS.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "BCI Lab GU": {},
     "Ghosh, Rajdeep": {
@@ -31,6 +36,26 @@
       "orcid": "0000-0001-9500-751X"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "stress"
+    },
+    {
+      "term": "Stroop test"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "mirror image recognition"
+    },
+    {
+      "term": "Emotiv Epoc Flex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.14560530.v1",
@@ -63,14 +88,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "SAM 40: Dataset of 40 Subject EEG Recordings to Monitor the Induced-Stress while performing Stroop Color-Word Test, Arithmetic Task, and Mirror Image Recognition Task",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "188 MB (962 files)"
   ],
@@ -83,27 +105,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG recordings from 40 participants collected to monitor induced stress during three tasks: the Stroop color-word test, an arithmetic task, and a mirror image recognition task, plus a relaxation condition. Data were recorded with a 32-channel Emotiv Epoc Flex at 128 Hz, with 3 trials per task per subject, for 480 recordings (about 3.33 hours). This BIDS deposit is a signal-identical conversion of the original figshare release.",
-  "methods_description": "EEG was recorded with a 32-channel Emotiv Epoc Flex at 128 Hz from 40 subjects. Each subject performed four conditions (arithmetic, mirror image recognition, relax, Stroop) with 3 trials each. Unfiltered raw .mat files were converted to BIDS BrainVision format with MNE-BIDS, with signal values preserved (µV converted to V). Ethical approval was obtained from the Gauhati University Institutional Ethics Committee.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "stress"
-    },
-    {
-      "term": "Stroop test"
-    },
-    {
-      "term": "mental arithmetic"
-    },
-    {
-      "term": "mirror image recognition"
-    },
-    {
-      "term": "Emotiv Epoc Flex"
-    }
-  ],
-  "source_hash": "6eb63f29f422dff9e537e4528541175879ca45035d9679fbf03090bd055f64e2"
+  "source_hash": "73c9135015a861785033e9bc85562dcd942a9fc73f313fa11829cd7b1cb7d738"
 }
